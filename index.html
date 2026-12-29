@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطابق — سيرتك أمام الوظيفة</title>
+<meta name="description" content="تحليل صادق لتوافق سيرتك الذاتية مع إعلان الوظيفة، مع الأدلة والناقص">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-inner">
+    <div class="brand"><span class="mark">م</span><div><h1>مطابق</h1><p>سيرتك أمام إعلان الوظيفة، بصدق</p></div></div>
+    <a class="repo" href="https://github.com/abdelkree5/mutabiq" target="_blank" rel="noopener">الكود على GitHub</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid">
+    <label class="box"><span>السيرة الذاتية</span><textarea id="cv" placeholder="الصق نص سيرتك هنا"></textarea></label>
+    <label class="box"><span>إعلان الوظيفة</span><textarea id="job" placeholder="الصق الإعلان هنا"></textarea></label>
+  </div>
+  <div class="actions">
+    <button id="go">حلّل التوافق</button>
+    <span class="hint" id="hint">لا يخترع شيئاً: كل دليل مقتبس من سيرتك، وكل نقص مذكور صريحاً.</span>
+  </div>
+
+  <section id="out" class="out" hidden>
+    <div class="score-card">
+      <div class="ring" id="ring"><span id="score">0</span></div>
+      <p id="verdict"></p>
+    </div>
+    <div class="cols">
+      <div class="panel"><h2>مطابق، ومع الدليل</h2><ul id="matched"></ul></div>
+      <div class="panel"><h2>ناقص</h2><ul id="missing" class="chips"></ul></div>
+    </div>
+    <div class="panel"><h2>ثلاث نقاط جاهزة للسيرة</h2><ul id="bullets"></ul></div>
+  </section>
+
+  <section class="how">
+    <h2>كيف يعمل</h2>
+    <ol>
+      <li>نموذج لغوي يقرأ الإعلان والسيرة ويستخرج المتطلبات فعلياً، لا كلمات مفتاحية فقط.</li>
+      <li>يقارن كل متطلب بما هو مكتوب في سيرتك، والدليل المقتبس يجب أن يكون نصاً حرفياً منها.</li>
+      <li>ما لم تجده في سيرتك يُعرض ناقصاً، ولا يُضاف إليها شيء لم تكتبه.</li>
+    </ol>
+  </section>
+</main>
+<footer class="foot"><div class="wrap"><p>النموذج: Gemini 2.5 Flash عبر خدمة خاصة. لا تُخزَّن سيرتك ولا يُحتفظ بها بعد التحليل.</p></div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
